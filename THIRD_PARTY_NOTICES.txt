@@ -1,0 +1,39 @@
+﻿SpecimenLabel v1.4 | 第三者データの出典・利用条件
+
+1. 日本郵便株式会社
+   「住所の郵便番号（ローマ字・zip形式）」
+   2026年11月9日更新版 KEN_ALL_ROME.CSV
+   https://www.post.japanpost.jp/service/search/zipcode/download/roman-zip.html
+   https://www.post.japanpost.jp/service/search/zipcode/download/readme_ro.html
+   日本郵便の説明では当該郵便番号データについて著作権を主張せず、再配布を認めています。
+   本ツールはデータから都道府県・市区町村・郡・区の名称とローマ字を抽出し、
+   学術ラベル向けの英語の行政区分等に加工した辞書を使用しています。
+   郵便番号や個別町域の全データは同梱しません。データの正確性・最新性は保証しません。
+
+2. localgovlistjp（kebhr）
+   https://github.com/kebhr/localgovlistjp
+   https://github.com/kebhr/localgovlistjp/blob/master/README.md
+   配布ファイル localgov_utf8_lf.csv を自治体名の一般的なローマ字表記の補助に利用。
+   リポジトリのREADMEは、日本郵便データ（上記）と別の自治体URLデータ
+   （code4fukui/localgovjp、CC0）を原データとして使用し、これらを除くファイルの
+   ライセンスをCC0としています。本ツールは自治体名部分のみ利用しています。
+   CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+   日本郵便データ・原データの条件はそれぞれに従います。
+
+3. 国名
+   Ver.1.2では以前内蔵していたISO国コード一覧（iso-codesパッケージ由来）を削除し、
+   ブラウザに標準搭載されているIntl.DisplayNamesを利用しています。
+   2文字の候補をプログラムで列挙し、取得可能な国・地域名を対応付ける処理です。
+   ブラウザやOSの実装を再配布せず、表示名を標準機能として利用します。
+   主な国の別名については手動の対応表も使用しています。
+
+4. フォント・標準API
+   HTMLとPDFの描画は利用者のWindows・ブラウザの標準フォント・Canvas等を使用します。
+   書体ファイル、ブラウザ・OS、PDFやExcelの外部ライブラリをバンドルしていません。
+   生成PDFは描画画像であり、フォントファイルは埋め込みません。
+
+5. プログラム本体
+   AI支援により作成。提供された標本様式を参考にレイアウトを再構成しています。
+   標本様式や博物館名称の権利が第三者に帰属する場合には、その許諾が別途必要です。
+   本ファイルは上記第三者データの利用条件を示すもので、プログラムの著作権を
+   本文のみで譲渡したり、第三者データに新たな制限を課すものではありません。
