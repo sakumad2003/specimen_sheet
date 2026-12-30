@@ -4,6 +4,8 @@ This is a project for easy solution for making herbarium specimen, especially fo
 菌類標本用に作りましが、コケや地衣にも使えるようにしてあります、博物館に寄贈するだけでなく個人コレクション、他の博物館でも多分使えるようにしてあります。
 
 ちなみに都道府県市町村名は日本語しか入れてなくても備考欄の下に英語表記に自動変換して入れてくれるようにしてあります。
+sample template https://github.com/sakumad2003/specimen_sheet/blob/main/specimen_template.xlsx
+result from sample 
 
 ◯アプリの動作について
 
